@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Produto</title>
+    <link rel="stylesheet" href="../css/estilo_produtos.css">
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+
+<body>
+
+    <main class="pop">
+
+        <h1 id="nome-produto"></h1>
+
+        <section class="slider">
+
+            <button id="btnAnterior">
+            </button>
+
+            <img id="imagemProduto" class="imagem_pop" src="" alt="Imagem do produto">
+
+            <button id="btnProximo">
+            </button>
+
+        </section>
+
+        <p id="descricaoProduto"></p>
+
+    </main>
+
+    <script>
+
+        const parametros = new URLSearchParams(window.location.search);
+
+        const nomeProduto = parametros.get("nomeProduto");
+        const descricaoProduto = parametros.get("descProduto");
+        const listaImagens = parametros.get("imgProduto");
+
+        document.getElementById("nome-produto").innerHTML = nomeProduto;
+        document.getElementById("descricaoProduto").innerHTML = descricaoProduto;
+
+        let imagens = [];
+
+        if (listaImagens != null) {
+            imagens = listaImagens.split(",");
+        }
+
+        let posicaoImagem = 0;
+
+        const imagemProduto = document.getElementById("imagemProduto");
+
+        function carregarImagem() {
+
+            if (imagens.length > 0) {
+                imagemProduto.src = imagens[posicaoImagem];
+            }
+
+        }
+
+        function proximaImagem() {
+
+            posicaoImagem++;
+
+            if (posicaoImagem >= imagens.length) {
+                posicaoImagem = 0;
+            }
+
+            carregarImagem();
+
+        }
+
+        function imagemAnterior() {
+
+            posicaoImagem--;
+
+            if (posicaoImagem < 0) {
+                posicaoImagem = imagens.length - 1;
+            }
+
+            carregarImagem();
+
+        }
+
+
+
+        carregarImagem();
+
+    </script>
+
+</body>
+
+</html>

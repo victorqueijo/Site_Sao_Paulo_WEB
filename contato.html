@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/estilocontato.css">
+
+<title>Cadastro São Paulo FC</title>
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Baloo 2', cursive;
+}
+
+html,
+body{
+    min-height:100%;
+}
+
+body{
+    background:#efefef;
+    display:flex;
+    flex-direction:column;
+}
+
+/*estilização do HEADER da pagina*/
+body{
+    margin: 0;
+    font-family: Tahoma;
+}
+header{
+    background-color: goldenrod;
+    padding: 40px;
+}
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+    background:black;
+    padding:12px 24px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+/* botão da página atual */
+nav a:last-child{
+    background:#0e0d0d;
+}
+
+/* efeito hover */
+nav a:hover{
+    background:red;
+    transform:translateY(-3px);
+}
+.spfc{
+    width: 15%;
+    padding: 10px 0 10px 5%;
+}
+nav{
+    color: black;
+    position: absolute;
+    top: 10%;
+    right: 8%;
+    font-size: 30px;
+    font-family: cursive;
+}
+nav li{
+    display: inline;
+    margin-right: 40px;
+    font-weight: bold;
+}
+.divHeader{
+    position: relative;
+}
+.banner {
+    width: 40%;
+    height: 30%;
+    object-fit: cover;
+    margin-left: 30%;
+    object-position: center;
+}
+
+/* CONTAINER */
+
+.container{
+    max-width:1100px;
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:50px;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(0,0,0,0.08);
+    flex:1;
+}
+
+/* TITULO */
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h1{
+    color:#d8a31b;
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#555;
+    font-size:24px;
+}
+
+/* FORM */
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.field{
+    display:flex;
+    flex-direction:column;
+}
+
+.field.full{
+    grid-column:1/3;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:22px;
+    font-weight:bold;
+    color:#222;
+}
+
+input,
+select,
+textarea{
+    padding:18px;
+    border:1px solid #d7d7d7;
+    border-radius:10px;
+    font-size:18px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#d8a31b;
+    box-shadow:0 0 8px rgba(216,163,27,0.3);
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+/* CHECKBOX */
+
+.checkbox{
+    grid-column:1/3;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:20px;
+    margin-top:10px;
+}
+
+.checkbox input{
+    width:22px;
+    height:22px;
+}
+
+/* BOTAO */
+
+.btn{
+    grid-column:1/3;
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+button{
+    width:400px;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#d8a31b;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#be8d11;
+    transform:translateY(-2px);
+}
+
+/* FOOTER */
+
+footer{
+    width:100%;
+    background:#d8a31b;
+    padding:35px 20px;
+    text-align:center;
+    color:white;
+    font-size:22px;
+    margin-top:40px;
+}
+
+footer p{
+    line-height:1.8;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+footer a:hover{
+    color:#5d0db8;
+}
+
+footer i{
+    margin-right:5px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    header{
+        padding:30px 20px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+    }
+
+    nav a{
+        font-size:22px;
+    }
+
+    .container{
+        padding:30px;
+    }
+
+    .title h1{
+        font-size:38px;
+    }
+
+    .title p{
+        font-size:20px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    .field.full,
+    .checkbox,
+    .btn{
+        grid-column:1;
+    }
+
+    button{
+        width:100%;
+    }
+
+    footer{
+        font-size:18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="img/Logo são paulo.png" class="spfc">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos/Produtos SPFC.html">Produtos</a>
+        <li>Contatos</li>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="title">
+        <h1>Cadastro de Torcedor</h1>
+        <p>Preencha seus dados para fazer parte da nossa torcida!</p>
+    </div>
+
+    <form>
+
+        <div class="field">
+            <label>Nome Completo</label>
+            <input type="text" placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="field">
+            <label>Data de Nascimento</label>
+            <input type="date">
+        </div>
+
+        <div class="field">
+            <label>E-mail</label>
+            <input type="email" placeholder="Digite seu e-mail">
+        </div>
+
+        <div class="field">
+            <label>Telefone</label>
+            <input type="tel" placeholder="(11) 99999-9999">
+        </div>
+
+        <div class="field">
+            <label>CPF</label>
+            <input type="text" placeholder="000.000.000-00">
+        </div>
+
+        <div class="field">
+            <label>CEP</label>
+            <input type="text" placeholder="00000-000">
+        </div>
+
+        <div class="field">
+            <label>Cidade</label>
+            <input type="text" placeholder="Digite sua cidade">
+        </div>
+
+        <div class="field">
+            <label>Estado</label>
+            <select>
+                <option>Selecione seu estado</option>
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>PR</option>
+            </select>
+        </div>
+
+        <div class="field full">
+            <label>Endereço</label>
+            <input type="text" placeholder="Digite seu endereço completo">
+        </div>
+
+        <div class="field">
+            <label>Bairro</label>
+            <input type="text" placeholder="Digite seu bairro">
+        </div>
+
+        <div class="field">
+            <label>Complemento</label>
+            <input type="text" placeholder="Apartamento, bloco, casa...">
+        </div>
+
+        <div class="field full">
+            <label>Mensagem</label>
+            <textarea placeholder="Deixe uma mensagem..."></textarea>
+        </div>
+
+        <div class="checkbox">
+            <input type="checkbox">
+            <span>
+                Aceito receber novidades, promoções e informações do São Paulo FC.
+            </span>
+        </div>
+
+        <div class="btn">
+            <button type="submit">Cadastrar</button>
+        </div>
+
+    </form>
+
+</div>
+
+<footer class="SPFC">
+
+    <div class="overlay">
+
+        <p>
+            Encomendas on-line:
+            <a href="https://wa.me/5511964908116" target="_blank">
+                <i class="fa fa-whatsapp"></i> (11) 96490-8116
+            </a>
+
+            |
+
+            <a href="https://instagram.com/saopaulocampeao" target="_blank">
+                <i class="fa fa-instagram"></i> @saopaulocampeão
+            </a>
+
+            <br><br>
+
+            SAO Store no Grand Plaza Shopping, em Santo André
+
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

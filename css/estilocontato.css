@@ -1,0 +1,282 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Baloo 2', cursive;
+}
+
+html,
+body{
+    min-height:100%;
+}
+
+body{
+    background:#efefef;
+    display:flex;
+    flex-direction:column;
+}
+
+/*estilização do HEADER da pagina*/
+body{
+    margin: 0;
+    font-family: Tahoma;
+}
+header{
+    background-color: goldenrod;
+    padding: 40px;
+}
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+    background:black;
+    padding:12px 24px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+/* botão da página atual */
+nav a:last-child{
+    background:#0e0d0d;
+}
+
+/* efeito hover */
+nav a:hover{
+    background:red;
+    transform:translateY(-3px);
+}
+.spfc{
+    width: 15%;
+    padding: 10px 0 10px 5%;
+}
+nav{
+    color: black;
+    position: absolute;
+    top: 10%;
+    right: 8%;
+    font-size: 30px;
+    font-family: cursive;
+}
+nav li{
+    display: inline;
+    margin-right: 40px;
+    font-weight: bold;
+}
+.divHeader{
+    position: relative;
+}
+.banner {
+    width: 40%;
+    height: 30%;
+    object-fit: cover;
+    margin-left: 30%;
+    object-position: center;
+}
+
+/* CONTAINER */
+
+.container{
+    max-width:1100px;
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:50px;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(0,0,0,0.08);
+    flex:1;
+}
+
+/* TITULO */
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h1{
+    color:#d8a31b;
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#555;
+    font-size:24px;
+}
+
+/* FORM */
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.field{
+    display:flex;
+    flex-direction:column;
+}
+
+.field.full{
+    grid-column:1/3;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:22px;
+    font-weight:bold;
+    color:#222;
+}
+
+input,
+select,
+textarea{
+    padding:18px;
+    border:1px solid #d7d7d7;
+    border-radius:10px;
+    font-size:18px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color:#d8a31b;
+    box-shadow:0 0 8px rgba(216,163,27,0.3);
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+/* CHECKBOX */
+
+.checkbox{
+    grid-column:1/3;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:20px;
+    margin-top:10px;
+}
+
+.checkbox input{
+    width:22px;
+    height:22px;
+}
+
+/* BOTAO */
+
+.btn{
+    grid-column:1/3;
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+button{
+    width:400px;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#d8a31b;
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#be8d11;
+    transform:translateY(-2px);
+}
+
+/* FOOTER */
+
+footer{
+    width:100%;
+    background:#d8a31b;
+    padding:35px 20px;
+    text-align:center;
+    color:white;
+    font-size:22px;
+    margin-top:40px;
+}
+
+footer p{
+    line-height:1.8;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+footer a:hover{
+    color:#5d0db8;
+}
+
+footer i{
+    margin-right:5px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+    header{
+        padding:30px 20px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+    }
+
+    nav a{
+        font-size:22px;
+    }
+
+    .container{
+        padding:30px;
+    }
+
+    .title h1{
+        font-size:38px;
+    }
+
+    .title p{
+        font-size:20px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    .field.full,
+    .checkbox,
+    .btn{
+        grid-column:1;
+    }
+
+    button{
+        width:100%;
+    }
+
+    footer{
+        font-size:18px;
+    }
+}
